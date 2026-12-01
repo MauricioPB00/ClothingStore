@@ -14,8 +14,8 @@ export class ControlComponent implements OnInit {
 
   tabs: { icon: string }[] = [
     { icon: 'fa fa-credit-card' },
+    { icon: 'fa-solid fa-money-bill'},
     { icon: 'fa fa-tshirt' },
-    { icon: 'fa fa-cogs' },
   ];
 
   cardOptions = [
